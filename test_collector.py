@@ -8,6 +8,7 @@ import unittest
 
 from collector import (
     Article,
+    build_json_payload,
     build_markdown_digest,
     clean_html,
     normalize_date,
@@ -116,6 +117,30 @@ class TestEcoCollector(unittest.TestCase):
         self.assertIn("# Hattan's Weekly Environmental Science Digest (2026-12-03)", md)
         self.assertIn("Stopping Sandstorms with Grasses", md)
         self.assertIn("Hattan's Notes & Reflections", md)
+
+    def test_build_json_payload_formats_articles_for_website(self) -> None:
+        article = Article(
+            title="Reforestation in Drylands",
+            url="https://example.org/reforest",
+            source="NASA Earth Observatory",
+            published="2026-12-03",
+            summary="New satellite data shows vegetation recovery.",
+            score=4,
+            matched_topics=["Reforestation & Land Restoration"],
+            matched_keywords=["reforestation", "drylands"],
+        )
+        payload = build_json_payload(
+            digest_title="Hattan's Weekly Environmental Science Digest",
+            run_date="2026-12-03",
+            matched_articles=[article],
+            bonus_articles=[],
+            stats={"feeds_total": 4, "feeds_succeeded": 4, "total_scanned": 100},
+            topics={"Reforestation & Land Restoration": ["reforestation"]},
+        )
+        self.assertEqual(payload["updated_date"], "2026-12-03")
+        self.assertEqual(payload["stats"]["matched_count"], 1)
+        self.assertEqual(payload["top_matches"][0]["title"], "Reforestation in Drylands")
+        self.assertEqual(payload["top_matches"][0]["keywords"], ["reforestation", "drylands"])
 
 
 if __name__ == "__main__":

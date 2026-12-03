@@ -237,6 +237,42 @@ def save_seen_urls(history_path: Path, seen_urls: set[str]) -> None:
         json.dump(payload, file, indent=2)
 
 
+def build_json_payload(
+    digest_title: str,
+    run_date: str,
+    matched_articles: list[Article],
+    bonus_articles: list[Article],
+    stats: dict[str, Any],
+    topics: dict[str, list[str]],
+) -> dict[str, Any]:
+    """Build a structured JSON object so websites (Blogger / Google Sites) can display the digest."""
+    def serialize(article: Article) -> dict[str, Any]:
+        return {
+            "title": article.title,
+            "url": article.url,
+            "source": article.source,
+            "published": article.published,
+            "summary": article.summary,
+            "score": article.score,
+            "topics": article.matched_topics,
+            "keywords": article.matched_keywords[:5],
+        }
+
+    return {
+        "title": digest_title,
+        "updated_date": run_date,
+        "focus_topics": list(topics.keys()),
+        "stats": {
+            "feeds_succeeded": stats["feeds_succeeded"],
+            "feeds_total": stats["feeds_total"],
+            "total_scanned": stats["total_scanned"],
+            "matched_count": len(matched_articles),
+        },
+        "top_matches": [serialize(a) for a in matched_articles],
+        "bonus_highlights": [serialize(a) for a in bonus_articles],
+    }
+
+
 def build_markdown_digest(
     digest_title: str,
     run_date: str,
@@ -401,9 +437,23 @@ def run_collector(
     output_dir.mkdir(parents=True, exist_ok=True)
     dated_file = output_dir / f"{run_date}_eco_digest.md"
     latest_file = output_dir / "LATEST_DIGEST.md"
+    latest_json_file = output_dir / "latest.json"
+
+    json_payload = build_json_payload(
+        digest_title=digest_title,
+        run_date=run_date,
+        matched_articles=matched,
+        bonus_articles=bonus,
+        stats=stats,
+        topics=topics,
+    )
 
     dated_file.write_text(markdown, encoding="utf-8")
     latest_file.write_text(markdown, encoding="utf-8")
+    latest_json_file.write_text(
+        json.dumps(json_payload, indent=2, ensure_ascii=False),
+        encoding="utf-8",
+    )
 
     # Save all newly scanned article URLs into history so future runs only show truly new stories
     updated_seen = load_seen_urls(history_path)
@@ -413,6 +463,7 @@ def run_collector(
 
     print(f"\nSaved digest to: {dated_file}")
     print(f"Updated latest:  {latest_file}")
+    print(f"Updated JSON:    {latest_json_file}")
     return dated_file
 
 
