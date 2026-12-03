@@ -405,9 +405,9 @@ def run_collector(
     dated_file.write_text(markdown, encoding="utf-8")
     latest_file.write_text(markdown, encoding="utf-8")
 
-    # Save newly digested article URLs into history
+    # Save all newly scanned article URLs into history so future runs only show truly new stories
     updated_seen = load_seen_urls(history_path)
-    for article in matched + bonus:
+    for article in unique_articles:
         updated_seen.add(article.url)
     save_seen_urls(history_path, updated_seen)
 
