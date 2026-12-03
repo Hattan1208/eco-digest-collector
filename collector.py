@@ -394,6 +394,10 @@ def run_collector(
         print(markdown)
         return None
 
+    if not include_seen and not matched and not bonus:
+        print("\nNo new articles since the last run—keeping existing digest untouched.")
+        return None
+
     output_dir.mkdir(parents=True, exist_ok=True)
     dated_file = output_dir / f"{run_date}_eco_digest.md"
     latest_file = output_dir / "LATEST_DIGEST.md"
