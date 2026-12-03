@@ -1,0 +1,36 @@
+name: Weekly Environmental Science Digest
+
+on:
+  schedule:
+    # Runs every Sunday at 13:00 UTC (8:00 AM EST / 9:00 AM EDT)
+    - cron: "0 13 * * 0"
+  workflow_dispatch: # Lets you click "Run workflow" manually anytime in GitHub!
+
+permissions:
+  contents: write
+
+jobs:
+  collect-digest:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+
+      - name: Run unit tests
+        run: python -m unittest test_collector.py -v
+
+      - name: Generate weekly digest
+        run: python collector.py
+
+      - name: Commit and push new digest
+        run: |
+          git config user.name "Hattan Eco Digest Bot"
+          git config user.email "actions@github.com"
+          git add digests/ data/
+          git diff --staged --quiet || git commit -m "Add weekly environmental science digest"
+          git push

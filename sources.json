@@ -1,0 +1,70 @@
+{
+  "digest_title": "Hattan's Weekly Environmental Science Digest",
+  "max_top_articles": 12,
+  "max_bonus_articles": 5,
+  "feeds": [
+    {
+      "name": "NASA Earth Observatory",
+      "url": "https://science.nasa.gov/feed/?science_org=19791%2C22453"
+    },
+    {
+      "name": "ScienceDaily Environment",
+      "url": "https://www.sciencedaily.com/rss/top/environment.xml"
+    },
+    {
+      "name": "UN News Climate Change",
+      "url": "https://news.un.org/feed/subscribe/en/news/topic/climate-change/feed/rss.xml"
+    },
+    {
+      "name": "Mongabay Conservation News",
+      "url": "https://news.mongabay.com/feed/"
+    }
+  ],
+  "topics": {
+    "Desertification & Drylands": [
+      "desertification",
+      "desert",
+      "arid",
+      "dryland",
+      "drylands",
+      "land degradation",
+      "soil erosion",
+      "dust storm",
+      "sandstorm",
+      "sahel",
+      "gobi",
+      "wuhai",
+      "juncao",
+      "oasis"
+    ],
+    "Drought & Water": [
+      "drought",
+      "megadrought",
+      "water scarcity",
+      "water shortage",
+      "rainfall",
+      "precipitation",
+      "groundwater",
+      "aquifer",
+      "heatwave",
+      "heat wave",
+      "aridity",
+      "wildfire"
+    ],
+    "Reforestation & Land Restoration": [
+      "reforestation",
+      "afforestation",
+      "tree planting",
+      "forest restoration",
+      "rewilding",
+      "restoration",
+      "deforestation",
+      "forest",
+      "trees",
+      "soil health",
+      "agroforestry",
+      "green wall",
+      "vegetation"
+    ]
+  }
+}
