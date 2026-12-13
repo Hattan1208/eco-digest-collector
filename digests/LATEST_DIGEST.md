@@ -1,46 +1,46 @@
-# Hattan's Weekly Environmental Science Digest (2026-12-06)
+# Hattan's Weekly Environmental Science Digest (2026-12-13)
 
 > **Focus Topics:** Desertification & Drylands · Drought & Water · Reforestation & Land Restoration
 
 ## Run Summary
 - **Feeds checked:** 4 / 4 succeeded
-- **Articles scanned:** 132 (26 new)
+- **Articles scanned:** 132 (61 new)
 - **Topic matches found:** 4
 
 ## Top Matches for Your Research
 
-### 1. [Major Storm Soaks Southern California](https://science.nasa.gov/earth/earth-observatory/major-storm-soaks-southern-california/)
-- **Source:** NASA Earth Observatory | **Published:** 2026-12-04 | **Relevance Score:** 2
-- **Topics:** Desertification & Drylands, Drought & Water (`desert`, `rainfall`)
-- **Summary:** A low-pressure system intensified over record-warm coastal waters and delivered extreme rainfall to coastal, mountain, and desert regions. The post Major Storm Soaks Southern California appeared first on NASA Science .
+### 1. [A Wet Turnaround for the Four Corners](https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/)
+- **Source:** NASA Earth Observatory | **Published:** 2026-12-10 | **Relevance Score:** 2
+- **Topics:** Drought & Water (`drought`, `groundwater`)
+- **Summary:** Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest. The post A Wet Turnaround for the Four Corners appeared first on NASA Science .
 
-### 2. [A family-loving desert lizard finds protection in Indigenous-led conservation](https://news.mongabay.com/2026/12/a-family-loving-desert-lizard-finds-protection-in-indigenous-led-conservation/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-04 | **Relevance Score:** 2
-- **Topics:** Desertification & Drylands (`desert`)
-- **Summary:** At sunset in Australia’s western deserts, an orange head pops out of a hole in the red sand. Below it, a tunnel runs about a meter down, some 3 feet, into cooler soil, and somewhere down there are its mate and kids. This orange guy is the great desert skink...
+### 2. [Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon](https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-10 | **Relevance Score:** 2
+- **Topics:** Reforestation & Land Restoration (`trees`, `agroforestry`)
+- **Summary:** The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in Napo province. A breeze carries the scent of fruit trees, while bird...
 
-### 3. [Smoke engulfs Brazilian Amazon as November fires reach two-decade high](https://news.mongabay.com/short-article/2026/12/smoke-engulfs-brazilian-amazon-as-november-fires-reach-two-decade-high/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-04 | **Relevance Score:** 1
-- **Topics:** Reforestation & Land Restoration (`forest`)
-- **Summary:** The Brazilian Amazon has recorded its worst November for fire hotspots since 2004, according to satellite data published on Dec. 1. Dangerous levels of smoke from forest fires have led authorities to temporarily close public schools in at least 25...
+### 3. [Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon](https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-11 | **Relevance Score:** 1
+- **Topics:** Drought & Water (`drought`)
+- **Summary:** JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years...
 
-### 4. [Should sacred forests count toward 30×30 global conservation goals?: Study](https://news.mongabay.com/2026/12/should-sacred-forests-count-toward-30x30-global-conservation-goals-study/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-03 | **Relevance Score:** 1
-- **Topics:** Reforestation & Land Restoration (`forest`)
-- **Summary:** Around the world, patches of forest remain protected not by law, but by belief. In the central and northern highlands of Ethiopia, native forest survives in groves around churches. In India’s Western Ghats, communities have guarded sacred groves for...
+### 4. [Armenia’s drive to replant its forests faces hurdles from weak institutions, clashing land interests](https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-10 | **Relevance Score:** 1
+- **Topics:** Desertification & Drylands (`arid`)
+- **Summary:** After decades of degradation and destruction, Armenia is trying to rebuild its natural capital, with ambitious national targets to reestablish forests across the country. From the country’s greener northern reaches through its drier, more arid center, efforts...
 
 ## Bonus Climate & Earth Science Highlights
 
-- **[Archaeologists discover 40,000-year-old masterpieces named “find of the year”](https://www.sciencedaily.com/releases/2026/12/261201010146.htm)** — *ScienceDaily Environment* (2026-12-05)
-  Two astonishingly detailed, 40,000-year-old bird sculptures carved from mammoth ivory have been discovered in a German cave. Measuring just two centimeters long, the figurines capture remarkably lifelike features and behaviors, showcasing the sophisticated...
-- **[Scientists finally crack the secret code of a 400-year-old shipwreck lock](https://www.sciencedaily.com/releases/2026/12/261201005910.htm)** — *ScienceDaily Environment* (2026-12-05)
-  Scientists have used advanced CT scanning technology to crack the secret four-letter code of a combination lock recovered from a shipwreck more than 400 years old. The discovery solves a centuries-old mystery while raising intriguing new questions about the...
-- **[World Soil Day: Sustainability for the soil that sustains us](https://news.mongabay.com/short-article/2026/12/world-soil-day-sustainability-for-the-soil-that-sustains-us/)** — *Mongabay Conservation News* (2026-12-05)
-  Every Dec. 5 World Soil Day is celebrated to “raise awareness of the key role of soils for food production, ecosystem services and human well-being, and to promote the sustainable management of soil resources,” according to the United Nations Food and...
-- **[An extinct human species survived where scientists thought it couldn’t](https://www.sciencedaily.com/releases/2026/12/261201200721.htm)** — *ScienceDaily Environment* (2026-12-04)
-  Ancient fossilized teeth reveal that Homo erectus survived in dense tropical rainforests hundreds of thousands of years ago, challenging longstanding assumptions about early human evolution. The discovery suggests that our extinct relatives were remarkably...
-- **[Scientists discover fish from the 1800s still swimming in an American river](https://www.sciencedaily.com/releases/2026/12/261201200715.htm)** — *ScienceDaily Environment* (2026-12-04)
-  Scientists have discovered that blue suckers swimming in Montana’s Missouri River can live for more than 130 years, making them some of North America’s longest-lived vertebrates. Remarkably, some of these fish have been alive since the dawn of the automobile,...
+- **[Fossilized vomit reveals the secret lives of Jurassic sea monsters](https://www.sciencedaily.com/releases/2026/12/261213004704.htm)** — *ScienceDaily Environment* (2026-12-13)
+  Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine...
+- **[Restoring Britain’s lost rainforests could slash flood peaks by 40%](https://www.sciencedaily.com/releases/2026/12/261210215129.htm)** — *ScienceDaily Environment* (2026-12-13)
+  Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against...
+- **[Global fossil fuel emissions are finally falling, but there’s a catch](https://www.sciencedaily.com/releases/2026/12/261208005303.htm)** — *ScienceDaily Environment* (2026-12-13)
+  Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring...
+- **[Scientists crack nature’s secret recipe for a lifesaving cancer drug](https://www.sciencedaily.com/releases/2026/12/261212075349.htm)** — *ScienceDaily Environment* (2026-12-12)
+  Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access...
+- **[A forgotten part of the female body may hold clues to infertility and cancer](https://www.sciencedaily.com/releases/2026/12/261212075347.htm)** — *ScienceDaily Environment* (2026-12-12)
+  Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important...
 
 ---
 
