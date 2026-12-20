@@ -1,124 +1,181 @@
 {
   "title": "Hattan's Weekly Environmental Science Digest",
-  "updated_date": "2026-12-13",
+  "updated_date": "2026-12-20",
   "focus_topics": [
     "Desertification & Drylands",
     "Drought & Water",
     "Reforestation & Land Restoration"
   ],
   "stats": {
-    "feeds_succeeded": 4,
+    "feeds_succeeded": 3,
     "feeds_total": 4,
-    "total_scanned": 132,
-    "matched_count": 4
+    "total_scanned": 72,
+    "matched_count": 8
   },
   "top_matches": [
     {
-      "title": "A Wet Turnaround for the Four Corners",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-wet-turnaround-for-the-four-corners/",
-      "source": "NASA Earth Observatory",
-      "published": "2026-12-10",
-      "summary": "Satellite-based groundwater maps show how quickly fall rains reversed drought in much of the Southwest. The post A Wet Turnaround for the Four Corners appeared first on NASA Science .",
+      "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
+      "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-18",
+      "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest...",
+      "score": 3,
+      "topics": [
+        "Reforestation & Land Restoration"
+      ],
+      "keywords": [
+        "forest",
+        "trees"
+      ]
+    },
+    {
+      "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
+      "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-18",
+      "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027,...",
       "score": 2,
       "topics": [
         "Drought & Water"
       ],
       "keywords": [
-        "drought",
-        "groundwater"
+        "rainfall"
       ]
     },
     {
-      "title": "Kichwa farmers fight against agrochemicals in the Ecuadorian Amazon",
-      "url": "https://news.mongabay.com/2026/12/kichwa-farmers-agrochemicals-ecuadorian-amazon/",
+      "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
+      "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-10",
-      "summary": "The sky looks slightly overcast, but there are no signs of rain. Efraín Alvarado walks through his chakra — a traditional agroforestry system — in the Kichwa community of Santa Rita, in Napo province. A breeze carries the scent of fruit trees, while bird...",
+      "published": "2026-12-18",
+      "summary": "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to...",
       "score": 2,
       "topics": [
         "Reforestation & Land Restoration"
       ],
       "keywords": [
-        "trees",
         "agroforestry"
       ]
     },
     {
-      "title": "Indonesia’s burned-out landscapes now face flood risks as wildfires make way for monsoon",
-      "url": "https://news.mongabay.com/2026/12/indonesias-burned-out-landscapes-now-face-flood-risks-as-wildfires-make-way-for-monsoon/",
+      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
+      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-11",
-      "summary": "JAKARTA — After months of devastating fires fueled by El Niño across much of Indonesia, officials are now bracing for flooding disasters as seasonal rains begin to inundate areas parched by prolonged drought. “Statistics for November over the past five years...",
+      "published": "2026-12-17",
+      "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded...",
+      "score": 2,
+      "topics": [
+        "Reforestation & Land Restoration"
+      ],
+      "keywords": [
+        "deforestation"
+      ]
+    },
+    {
+      "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
+      "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-17",
+      "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of...",
+      "score": 2,
+      "topics": [
+        "Reforestation & Land Restoration"
+      ],
+      "keywords": [
+        "forest",
+        "trees"
+      ]
+    },
+    {
+      "title": "The year in rainforests 2026",
+      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-17",
+      "summary": "By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s...",
+      "score": 2,
+      "topics": [
+        "Reforestation & Land Restoration"
+      ],
+      "keywords": [
+        "deforestation",
+        "forest"
+      ]
+    },
+    {
+      "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
+      "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-18",
+      "summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during...",
+      "score": 1,
+      "topics": [
+        "Reforestation & Land Restoration"
+      ],
+      "keywords": [
+        "trees"
+      ]
+    },
+    {
+      "title": "Record Heat in California’s Coastal Waters",
+      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
+      "source": "NASA Earth Observatory",
+      "published": "2026-12-14",
+      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs. The post Record Heat in California’s Coastal Waters appeared first on NASA Science .",
       "score": 1,
       "topics": [
         "Drought & Water"
       ],
       "keywords": [
-        "drought"
-      ]
-    },
-    {
-      "title": "Armenia’s drive to replant its forests faces hurdles from weak institutions, clashing land interests",
-      "url": "https://news.mongabay.com/2026/12/armenias-drive-to-replant-its-forests-faces-hurdles-from-weak-institutions-clashing-land-uses/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-10",
-      "summary": "After decades of degradation and destruction, Armenia is trying to rebuild its natural capital, with ambitious national targets to reestablish forests across the country. From the country’s greener northern reaches through its drier, more arid center, efforts...",
-      "score": 1,
-      "topics": [
-        "Desertification & Drylands"
-      ],
-      "keywords": [
-        "arid"
+        "heat wave"
       ]
     }
   ],
   "bonus_highlights": [
     {
-      "title": "Fossilized vomit reveals the secret lives of Jurassic sea monsters",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261213004704.htm",
-      "source": "ScienceDaily Environment",
-      "published": "2026-12-13",
-      "summary": "Fossilized vomit has revealed that plesiosaurs likely hunted in deep waters before swimming close to shore to expel the indigestible remains of their meals. The discovery offers an extraordinary glimpse into the secret lives of these prehistoric marine...",
+      "title": "When the Amazon is your aquarium",
+      "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-19",
+      "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "Restoring Britain’s lost rainforests could slash flood peaks by 40%",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261210215129.htm",
-      "source": "ScienceDaily Environment",
-      "published": "2026-12-13",
-      "summary": "Restoring temperate rainforests could slash downstream flood peaks by up to 40%, according to pioneering research from the University of Leeds. Their lush layers of mosses, ferns, and lichens act like giant natural sponges, offering a powerful defense against...",
+      "title": "A Gold View of the Blue Planet",
+      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
+      "source": "NASA Earth Observatory",
+      "published": "2026-12-18",
+      "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet. The post A Gold View of the Blue Planet appeared first on NASA Science .",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "Global fossil fuel emissions are finally falling, but there’s a catch",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261208005303.htm",
-      "source": "ScienceDaily Environment",
-      "published": "2026-12-13",
-      "summary": "Global fossil fuel emissions are expected to fall in 2026, but rising emissions from land-use changes are pushing total carbon dioxide emissions even higher. Scientists say rapidly expanding clean energy technologies could help reverse this trend and bring...",
+      "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
+      "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-18",
+      "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "Scientists crack nature’s secret recipe for a lifesaving cancer drug",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075349.htm",
-      "source": "ScienceDaily Environment",
-      "published": "2026-12-12",
-      "summary": "Scientists have unlocked the complete biological recipe for producing a powerful cancer drug and successfully engineered tobacco plants to manufacture it. The breakthrough could transform how taxol is produced, potentially reducing costs and expanding access...",
+      "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
+      "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-18",
+      "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge;...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "A forgotten part of the female body may hold clues to infertility and cancer",
-      "url": "https://www.sciencedaily.com/releases/2026/12/261212075347.htm",
-      "source": "ScienceDaily Environment",
-      "published": "2026-12-12",
-      "summary": "Scientists have uncovered an unexpected role for a long-forgotten ovarian structure in the formation of cells that protect and nurture developing eggs. The discovery reveals a previously unknown aspect of female reproductive biology that could have important...",
+      "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
+      "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-18",
+      "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where...",
       "score": 0,
       "topics": [],
       "keywords": []
