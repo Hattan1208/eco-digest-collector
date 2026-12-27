@@ -1,69 +1,56 @@
-# Hattan's Weekly Environmental Science Digest (2026-12-20)
+# Hattan's Weekly Environmental Science Digest (2026-12-27)
 
 > **Focus Topics:** Desertification & Drylands · Drought & Water · Reforestation & Land Restoration
 
 ## Run Summary
-- **Feeds checked:** 3 / 4 succeeded
-- **Articles scanned:** 72 (38 new)
-- **Topic matches found:** 8
-
-### Feed Notes (Skipped Due to Network/Source Error)
-- ScienceDaily Environment (https://www.sciencedaily.com/rss/top/environment.xml): junk after document element: line 440, column 46
+- **Feeds checked:** 4 / 4 succeeded
+- **Articles scanned:** 132 (76 new)
+- **Topic matches found:** 6
 
 ## Top Matches for Your Research
 
-### 1. [Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests](https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-18 | **Relevance Score:** 3
+### 1. [Getting up close and personal with Tasmania’s tallest trees](https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-24 | **Relevance Score:** 3
 - **Topics:** Reforestation & Land Restoration (`forest`, `trees`)
-- **Summary:** PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest...
+- **Summary:** HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the...
 
-### 2. [New interactive map shows how El Niño could reshape rainfall and temperatures](https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-18 | **Relevance Score:** 2
-- **Topics:** Drought & Water (`rainfall`)
-- **Summary:** A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027,...
+### 2. [Australian state to phase out native forest logging by 2030 as market, ecological risks align](https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-25 | **Relevance Score:** 2
+- **Topics:** Reforestation & Land Restoration (`forest`)
+- **Summary:** The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses...
 
-### 3. [Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes](https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-18 | **Relevance Score:** 2
-- **Topics:** Reforestation & Land Restoration (`agroforestry`)
-- **Summary:** Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to...
-
-### 4. [Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits](https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-17 | **Relevance Score:** 2
-- **Topics:** Reforestation & Land Restoration (`deforestation`)
-- **Summary:** When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded...
-
-### 5. [In logged forests, leaving nature alone may be better for the birds, Borneo study shows](https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-17 | **Relevance Score:** 2
+### 3. [Giant dung beetles help chimpanzees regenerate rainforests](https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-25 | **Relevance Score:** 2
 - **Topics:** Reforestation & Land Restoration (`forest`, `trees`)
-- **Summary:** There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of...
+- **Summary:** In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as...
 
-### 6. [The year in rainforests 2026](https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-17 | **Relevance Score:** 2
-- **Topics:** Reforestation & Land Restoration (`deforestation`, `forest`)
-- **Summary:** By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s...
-
-### 7. [Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows](https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/)
-- **Source:** Mongabay Conservation News | **Published:** 2026-12-18 | **Relevance Score:** 1
+### 4. [A scorpion the size of a coffee table roamed Earth before trees existed](https://www.sciencedaily.com/releases/2026/12/261214203434.htm)
+- **Source:** ScienceDaily Environment | **Published:** 2026-12-15 | **Relevance Score:** 2
 - **Topics:** Reforestation & Land Restoration (`trees`)
-- **Summary:** In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during...
+- **Summary:** Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil...
 
-### 8. [Record Heat in California’s Coastal Waters](https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/)
-- **Source:** NASA Earth Observatory | **Published:** 2026-12-14 | **Relevance Score:** 1
-- **Topics:** Drought & Water (`heat wave`)
-- **Summary:** El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs. The post Record Heat in California’s Coastal Waters appeared first on NASA Science .
+### 5. [Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates](https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-24 | **Relevance Score:** 1
+- **Topics:** Reforestation & Land Restoration (`forest`)
+- **Summary:** A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the...
+
+### 6. [This ancient plant is saving Mali’s herds](https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/)
+- **Source:** Mongabay Conservation News | **Published:** 2026-12-23 | **Relevance Score:** 1
+- **Topics:** Desertification & Drylands (`sahel`)
+- **Summary:** As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant...
 
 ## Bonus Climate & Earth Science Highlights
 
-- **[When the Amazon is your aquarium](https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/)** — *Mongabay Conservation News* (2026-12-19)
-  RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often...
-- **[A Gold View of the Blue Planet](https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/)** — *NASA Earth Observatory* (2026-12-18)
-  After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet. The post A Gold View of the Blue Planet appeared first on NASA Science .
-- **[Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods](https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/)** — *Mongabay Conservation News* (2026-12-18)
-  Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru...
-- **[Colombia’s offshore wind ambitions meet communities wary of broken promises](https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/)** — *Mongabay Conservation News* (2026-12-18)
-  In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge;...
-- **[A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)](https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/)** — *Mongabay Conservation News* (2026-12-18)
-  “Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where...
+- **[Arctic sea ice is hiding far more life than scientists expected](https://www.sciencedaily.com/releases/2026/12/261216074043.htm)** — *ScienceDaily Environment* (2026-12-26)
+  The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its...
+- **[Scientists accidentally discover a 100-million-year-old flower hidden inside a rock](https://www.sciencedaily.com/releases/2026/12/261216074035.htm)** — *ScienceDaily Environment* (2026-12-25)
+  A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved...
+- **[16,000 whales have found an unexpected feeding paradise in the Arctic](https://www.sciencedaily.com/releases/2026/12/261215225731.htm)** — *ScienceDaily Environment* (2026-12-25)
+  Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically...
+- **[Latest mining waste spill in Zambia raises concerns over environmental oversight](https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/)** — *Mongabay Conservation News* (2026-12-25)
+  Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest incident, at...
+- **[In 2026, tigers grab headlines among big cats in Nepal](https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/)** — *Mongabay Conservation News* (2026-12-25)
+  KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials...
 
 ---
 

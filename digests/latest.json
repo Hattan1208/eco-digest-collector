@@ -1,24 +1,24 @@
 {
   "title": "Hattan's Weekly Environmental Science Digest",
-  "updated_date": "2026-12-20",
+  "updated_date": "2026-12-27",
   "focus_topics": [
     "Desertification & Drylands",
     "Drought & Water",
     "Reforestation & Land Restoration"
   ],
   "stats": {
-    "feeds_succeeded": 3,
+    "feeds_succeeded": 4,
     "feeds_total": 4,
-    "total_scanned": 72,
-    "matched_count": 8
+    "total_scanned": 132,
+    "matched_count": 6
   },
   "top_matches": [
     {
-      "title": "Prague shoppers snap up ‘imperfect’ Christmas trees from Czech forests",
-      "url": "https://news.mongabay.com/short-article/2026/12/prague-shoppers-snap-up-imperfect-christmas-trees-from-czech-forests/",
+      "title": "Getting up close and personal with Tasmania’s tallest trees",
+      "url": "https://news.mongabay.com/2026/12/getting-up-close-and-personal-with-tasmanias-tallest-trees/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "PRAGUE (AP) — Perfectly symmetrical conifers have long seemed to be a nonnegotiable part of Christmas in the Czech Republic. But Christmas tree shoppers in Prague now have an alternative to those picture-perfect trees grown on farms. A byproduct of forest...",
+      "published": "2026-12-24",
+      "summary": "HOBART, Australia — Tasmania, an island roughly the size of Sri Lanka and Australia’s southernmost state, is home to a diverse range of forest systems. In the northwest is the Tarkine, the largest tract of temperate rainforest in Australia. In the east, the...",
       "score": 3,
       "topics": [
         "Reforestation & Land Restoration"
@@ -29,53 +29,25 @@
       ]
     },
     {
-      "title": "New interactive map shows how El Niño could reshape rainfall and temperatures",
-      "url": "https://news.mongabay.com/short-article/2026/12/new-interactive-map-shows-how-el-nino-could-reshape-rainfall-and-temperatures/",
+      "title": "Australian state to phase out native forest logging by 2030 as market, ecological risks align",
+      "url": "https://news.mongabay.com/short-article/2026/12/australian-state-to-phase-out-native-forest-logging-by-2030-as-market-ecological-risks-align/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "A new online map shows how the current El Niño, one of the strongest on record, could change rainfall patterns and temperatures across four continents. Mongabay Brasil’s Amaitê Santos reported that the tool shows projected monthly scenarios through June 2027,...",
-      "score": 2,
-      "topics": [
-        "Drought & Water"
-      ],
-      "keywords": [
-        "rainfall"
-      ]
-    },
-    {
-      "title": "Rohingya refugees in Bangladesh use traditional agroforestry to restore degraded landscapes",
-      "url": "https://news.mongabay.com/short-article/2026/12/rohingya-refugees-in-bangladesh-use-traditional-agroforestry-to-restore-degraded-landscapes/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "Bangladesh is home to the world’s largest refugee settlement; hundreds of thousands of ethnic Rohingya people from Myanmar have settled there. Mongabay contributor Ata Ullah for reports that Rohingya families are reviving ancestral farming techniques to...",
+      "published": "2026-12-25",
+      "summary": "The state government of New South Wales in Australia has announced it will end logging in its public native hardwood forests by July 2030, and shift its timber production to softwood plantations. This transition is aimed at capping years of financial losses...",
       "score": 2,
       "topics": [
         "Reforestation & Land Restoration"
       ],
       "keywords": [
-        "agroforestry"
+        "forest"
       ]
     },
     {
-      "title": "Retreaded tires exempted from EU deforestation rules after lobbying, despite inflated benefits",
-      "url": "https://news.mongabay.com/2026/12/retreaded-tires-exempted-from-eu-deforestation-rules-after-lobbying-despite-inflated-benefits/",
+      "title": "Giant dung beetles help chimpanzees regenerate rainforests",
+      "url": "https://news.mongabay.com/short-article/2026/12/giant-dung-beetles-help-chimpanzees-regenerate-rainforests/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-17",
-      "summary": "When the European Union’s Deforestation Regulation was drafted, it encompassed the rubber industry, whose plantations are considered a major driver of tree loss. But after industry lobbying, the rules no longer include a key part of the business: retreaded...",
-      "score": 2,
-      "topics": [
-        "Reforestation & Land Restoration"
-      ],
-      "keywords": [
-        "deforestation"
-      ]
-    },
-    {
-      "title": "In logged forests, leaving nature alone may be better for the birds, Borneo study shows",
-      "url": "https://news.mongabay.com/2026/12/in-logged-forests-leaving-nature-alone-may-be-better-for-the-birds-borneo-study-shows/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-17",
-      "summary": "There’s more than one way to restore a selectively logged tropical forest. From “active” techniques that involve planting trees and clearing woody vines that might slow their growth, to allowing degraded areas to regenerate naturally (“passive”), an array of...",
+      "published": "2026-12-25",
+      "summary": "In Taï National Park, southwestern Côte d’Ivoire, chimpanzees eat the fruits of numerous dominant trees, then excrete the seeds on the forest floor. However, to germinate, those seeds need a helping hand from tiny crawlers: tunnelling dung beetles known as...",
       "score": 2,
       "topics": [
         "Reforestation & Land Restoration"
@@ -86,27 +58,12 @@
       ]
     },
     {
-      "title": "The year in rainforests 2026",
-      "url": "https://news.mongabay.com/2026/12/the-year-in-rainforests-2026/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-17",
-      "summary": "By one measure, 2026 brought some welcome news about the world’s forests. Global deforestation fell by 15% in 2025 to just over 7 million hectares, according to the Forest Declaration Assessment. It was the biggest annual decline since the assessment’s...",
+      "title": "A scorpion the size of a coffee table roamed Earth before trees existed",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261214203434.htm",
+      "source": "ScienceDaily Environment",
+      "published": "2026-12-15",
+      "summary": "Scientists have confirmed that a meter-long prehistoric predator was the largest scorpion ever known to exist, solving a fossil mystery that lasted more than 150 years. The enormous creature lived 415 million years ago, before trees had even evolved. Fossil...",
       "score": 2,
-      "topics": [
-        "Reforestation & Land Restoration"
-      ],
-      "keywords": [
-        "deforestation",
-        "forest"
-      ]
-    },
-    {
-      "title": "Afro-Brazilian sacred groves can help cities be greener and beat the heat, study shows",
-      "url": "https://news.mongabay.com/2026/12/afro-brazilian-sacred-groves-can-help-cities-be-greener-and-beat-the-heat-study-shows/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "In Candomblé, an Afro-Brazilian religion rooted in West and Central African spiritual traditions and influenced by Catholicism, elements of nature, such as trees, leaves and forests are regarded as divine forces. The religion spread throughout Brazil during...",
-      "score": 1,
       "topics": [
         "Reforestation & Land Restoration"
       ],
@@ -115,67 +72,81 @@
       ]
     },
     {
-      "title": "Record Heat in California’s Coastal Waters",
-      "url": "https://science.nasa.gov/earth/earth-observatory/record-heat-in-californias-coastal-waters/",
-      "source": "NASA Earth Observatory",
-      "published": "2026-12-14",
-      "summary": "El Niño’s arrival in the wake of a prolonged marine heat wave helped drive sea surface temperatures to record highs. The post Record Heat in California’s Coastal Waters appeared first on NASA Science .",
+      "title": "Sri Lanka seizure highlights growing trade in unprotected insects and invertebrates",
+      "url": "https://news.mongabay.com/short-article/2026/12/sri-lanka-seizure-highlights-growing-trade-in-unprotected-insects-and-invertebrates/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-24",
+      "summary": "A recent attempt at trafficking hundreds of animals and plants from Sri Lanka’s Sinharaja Forest Reserve highlights a global surge in the unregulated trade in exotic insects and invertebrates, according to wildlife trade expert Chris Shepherd with the...",
       "score": 1,
       "topics": [
-        "Drought & Water"
+        "Reforestation & Land Restoration"
       ],
       "keywords": [
-        "heat wave"
+        "forest"
+      ]
+    },
+    {
+      "title": "This ancient plant is saving Mali’s herds",
+      "url": "https://news.mongabay.com/short-article/2026/12/this-ancient-plant-is-saving-malis-herds/",
+      "source": "Mongabay Conservation News",
+      "published": "2026-12-23",
+      "summary": "As climate change intensifies droughts across the Sahel, livestock herders in Mali are struggling to find enough pasture to feed their animals. In northern Mali, along the Niger River, local communities are cultivating bourgou, a native aquatic forage plant...",
+      "score": 1,
+      "topics": [
+        "Desertification & Drylands"
+      ],
+      "keywords": [
+        "sahel"
       ]
     }
   ],
   "bonus_highlights": [
     {
-      "title": "When the Amazon is your aquarium",
-      "url": "https://news.mongabay.com/video/2026/12/when-the-amazon-is-your-aquarium/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-19",
-      "summary": "RIO NEGRO BASIN, Brazil — For generations, traditional fishing families have made a living catching colorful ornamental fish in the Rio Negro Basin, one of the most pristine river systems in the Brazilian Amazon. Known as piabeiros, these fishermen are often...",
+      "title": "Arctic sea ice is hiding far more life than scientists expected",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074043.htm",
+      "source": "ScienceDaily Environment",
+      "published": "2026-12-26",
+      "summary": "The seemingly lifeless Arctic sea ice conceals a bustling ecosystem of tiny marine animals that survive months of darkness and near-starvation. Scientists discovered that the ice provides a vital winter refuge, feeding ground, and nursery, revealing its...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "A Gold View of the Blue Planet",
-      "url": "https://science.nasa.gov/earth/earth-observatory/a-gold-view-of-the-blue-planet/",
-      "source": "NASA Earth Observatory",
-      "published": "2026-12-18",
-      "summary": "After slingshotting around Earth, an ESCAPADE spacecraft snapped farewell photos as it headed off toward the Red Planet. The post A Gold View of the Blue Planet appeared first on NASA Science .",
+      "title": "Scientists accidentally discover a 100-million-year-old flower hidden inside a rock",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261216074035.htm",
+      "source": "ScienceDaily Environment",
+      "published": "2026-12-25",
+      "summary": "A tiny flower that bloomed during the age of the dinosaurs has been discovered hiding inside a museum rock specimen collected more than 130 years ago. Using advanced X-ray scanning technology, scientists accidentally uncovered the remarkably preserved...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "Dengue surges in Peru and Ecuador amid El Niño-driven heat and floods",
-      "url": "https://news.mongabay.com/short-article/2026/12/dengue-surges-in-peru-and-ecuador-amid-el-nino-driven-heat-and-floods/",
-      "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "Peru declared a nationwide health emergency on Dec. 13 as a dengue outbreak spread throughout the nation. Neighboring Ecuador declared an emergency on the same day amid rising dengue cases and infrastructure damage following deadly floods. As of Dec. 14. Peru...",
+      "title": "16,000 whales have found an unexpected feeding paradise in the Arctic",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261215225731.htm",
+      "source": "ScienceDaily Environment",
+      "published": "2026-12-25",
+      "summary": "Rising ocean temperatures and disappearing sea ice have turned East Greenland into an unexpected feeding paradise for thousands of baleen whales. While these enormous newcomers are benefiting from a shifting abundance of fish, their arrival could dramatically...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "Colombia’s offshore wind ambitions meet communities wary of broken promises",
-      "url": "https://news.mongabay.com/2026/12/colombias-offshore-wind-ambitions-meet-communities-wary-of-broken-promises/",
+      "title": "Latest mining waste spill in Zambia raises concerns over environmental oversight",
+      "url": "https://news.mongabay.com/short-article/2026/12/latest-mining-waste-spill-in-zambia-raises-concerns-over-environmental-oversight/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "In Galerazamba, a tiny coastal town 40 kilometers, about 25 miles, north of Cartagena, Colombia, everything speaks of crumbling prosperity. An old lighthouse sits atop an eroding cliff; huge warehouses with missing roof panels squat at the sea’s edge;...",
+      "published": "2026-12-25",
+      "summary": "Zambia’s Copperbelt province has recorded yet another incident of a facility holding mining waste, or tailings, raising fresh concerns about environmental oversight as the country pursues an ambitious expansion of copper production. The latest incident, at...",
       "score": 0,
       "topics": [],
       "keywords": []
     },
     {
-      "title": "A seat at the table isn’t enough: Youth reflections from biodiversity COP17 (commentary)",
-      "url": "https://news.mongabay.com/2026/12/a-seat-at-the-table-isnt-enough-youth-reflections-from-biodiversity-cop17-commentary/",
+      "title": "In 2026, tigers grab headlines among big cats in Nepal",
+      "url": "https://news.mongabay.com/2026/12/in-2026-tigers-grab-headlines-among-big-cats-in-nepal/",
       "source": "Mongabay Conservation News",
-      "published": "2026-12-18",
-      "summary": "“Why is it important for young people to be included in forums like these?” “What do they wish to contribute?” Both of these are questions that I was asked a number of times by different people in the hallways of the Meridian Center in Yerevan, Armenia, where...",
+      "published": "2026-12-25",
+      "summary": "KATHMANDU – In 2026, Mongabay continued its coverage related to the three big cats found in Nepal: tigers, leopards and snow leopards. The main story of 2026 was the announcement of fresh estimates for the country’s tiger population. In July, officials...",
       "score": 0,
       "topics": [],
       "keywords": []
